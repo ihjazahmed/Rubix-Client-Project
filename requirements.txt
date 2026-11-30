@@ -1,0 +1,27 @@
+# Install with:  pip install -r requirements.txt
+# Tested ranges; the exact versions of every run are saved in outputs/environment.json
+
+# core
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+joblib>=1.3
+pyyaml>=6.0
+matplotlib>=3.7
+seaborn>=0.12
+
+# models
+statsmodels>=0.14        # SARIMA + decomposition
+prophet>=1.1             # Prophet
+xgboost>=2.0             # XGBoost
+lightgbm>=4.0            # LightGBM
+tensorflow>=2.15         # LSTM
+
+# deliverables
+reportlab>=4.0           # PDF report
+streamlit>=1.30          # dashboard
+jupyter>=1.0             # to run the submission notebook
+
+# optional: cross-check against the client's MySQL database
+pymysql>=1.1

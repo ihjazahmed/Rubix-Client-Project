@@ -1,0 +1,166 @@
+# =============================================================================
+# config.yaml - EVERY setting and assumption of the project lives here.
+#
+# Nothing in the Python code is hard-coded: if a reviewer or the client wants
+# to change an assumption (lead time, KM threshold, number of A-class parts,
+# spelling fixes ...), they change it here and re-run `python main.py`.
+# Lines marked ASSUMPTION are not in the data and must be confirmed with the client.
+# =============================================================================
+
+project:
+  name: "Spare Parts Inventory Forecasting (PRCL-0027, client: NewX Services)"
+  author: "Ihjaz Ahmed"
+  random_state: 42
+  service_centre: "NEWX_SC_01"        # ASSUMPTION: the data has no centre column (see data-quality check)
+
+# All paths are RELATIVE to the project folder (the folder that holds main.py).
+paths:
+  raw_data: "data/raw/inventory_forecasting.csv"
+  processed_dir: "data/processed"
+  outputs_dir: "outputs"
+  figures_dir: "outputs/figures"
+  models_dir: "models"
+  reports_dir: "reports"
+
+# Optional cross-check against the client's MySQL table.
+# The password is NEVER written here: it is read from environment variables
+# NEWX_DB_HOST, NEWX_DB_USER, NEWX_DB_PASSWORD (and optional NEWX_DB_PORT).
+database:
+  name: "project_service_data"
+  table: "service_data"
+
+data:
+  date_format: "%d-%m-%y"
+  first_full_week: "2017-06-05"        # the week of 29 May 2017 has only 2 days of data
+  latest_valid_date: "2026-11-01"      # dates after this are flagged as "in the future"
+  km_outlier_threshold: 150000         # sits inside an empty gap of the KM distribution (see EDA)
+  km_bin_edges: [-1, 1000, 5000, 10000, 20000, 30000, 50000]   # the threshold is added as last edge
+  km_bin_labels: ["0-1k", "1k-5k", "5k-10k", "10k-20k", "20k-30k", "30k-50k", "50k+"]
+  bengaluru_rto_codes: ["KA01", "KA02", "KA03", "KA04", "KA05", "KA41", "KA50", "KA51", "KA52", "KA53"]
+  job_card_keys: ["vehicle_no", "business_partner_name", "vehicle_model", "job_card_date", "current_km_reading"]
+
+# Rules used to clean part names and to separate spare parts from services.
+# They are kept here (not in the code) so the client can review and correct them.
+cleaning:
+  spelling_fixes:
+    OVERHUAL: OVERHAUL
+    DISK: DISC
+    TIMMING: TIMING
+    CYLENDER: CYLINDER
+    GRAINDING: GRINDING
+    ACCELATOR: ACCELERATOR
+    VISIOR: VISOR
+    RACTIFIER: RECTIFIER
+    DOOM: DOME
+    LENSE: LENS
+    WIELDING: WELDING
+    REPALCEMENT: REPLACEMENT
+    LABOR: LABOUR
+    GUAGE: GAUGE
+    SPPEDOMETER: SPEEDOMETER
+    MUDGAURD: MUDGUARD
+    BREAK: BRAKE
+    ASSMEBLY: ASSEMBLY
+    ASSEBLY: ASSEMBLY
+    TARMINAL: TERMINAL
+  service_keywords: [SERVICE, LUBRICATION, POLISH, CHECKUP, CHECK, OVERHAUL, LABOUR, WASHING, GRINDING,
+                     RESET, BEND, CLEANING, CHARGE, CHARGES, REPLACEMENT, CONSUMABLES, WORK, REPAIR,
+                     WELDING, FITTING, ALIGNMENT, PAINTING, ADJUSTMENT, COATING, PUNCHER, THREADING,
+                     REBORE, DENT, REMOVAL, CONDITION]
+  admin_keywords: [FEES, TAX, INSURANCE, PAYMENT, EXPENSES, CARD, SHOW]
+  # Names that the keyword rules would get wrong are fixed explicitly:
+  class_overrides:
+    "TYRE REPLACEMENT": "Spare part"                      # a tyre is supplied; labour is bundled
+    "DOME REPLACEMENT": "Spare part"                      # head-light dome supplied
+    "VISOR WITH LABOUR": "Spare part"                     # visor supplied with fitting
+    "SERVICE AND ONE WAY CLUTCH BUSH KIT": "Spare part"   # a part billed on a service line
+    "PETROL": "Fee/Admin"                                 # fuel, not a stocked spare part
+    "PULSAR RS 200 ABS": "Fee/Admin"                      # a vehicle sale entry
+
+calendar:
+  season_map: {12: Winter, 1: Winter, 2: Winter, 3: Summer, 4: Summer, 5: Summer,
+               6: Monsoon, 7: Monsoon, 8: Monsoon, 9: Monsoon, 10: Post-monsoon, 11: Post-monsoon}
+  season_order: [Summer, Monsoon, Post-monsoon, Winter]
+  festivals:
+    "Ganesh Chaturthi 2017": "2017-08-25"
+    "Dussehra 2017": "2017-09-30"
+    "Diwali 2017": "2017-10-19"
+    "Ganesh Chaturthi 2018": "2018-09-13"
+    "Dussehra 2018": "2018-10-19"
+    "Diwali 2018": "2018-11-07"
+    "Sankranti 2019": "2019-01-15"
+
+segmentation:
+  n_a_class_parts: 20          # A-class = parts forecast with the selected model
+  b_class_cum_share: 95.0      # A + B parts cover this % of all lines; the rest is C-class
+  new_part_weeks: 8            # first sale within the last 8 weeks -> "New"
+  discontinued_weeks: 26       # no sale in the last 26 weeks -> "Discontinued"
+  level_shift: {recent_weeks: 13, ratio: 3.0, min_level: 1.0}   # billing-change detector
+
+features:
+  lags: [1, 2, 3, 4, 8]
+  rolling_windows: [4, 8, 12]
+  signal_window: 4             # workshop signals are averaged over the last 4 weeks
+
+evaluation:
+  fold_weeks: 13               # one quarter per fold
+  n_folds: 3                   # Backtest 1, Backtest 2 (model selection) + Test (confirmation only)
+  warmup_weeks: 8              # first weeks have no lag-8 value, so they are not training rows
+  selection_tolerance: 0.02    # runner-up within 2% of the best MAE -> lower RMSE decides
+  bootstrap_samples: 2000
+  target_reduction_pct: 20     # project goal: -20% overstock AND stockout events vs the naive baseline
+
+models:
+  # Every model in this list competes. Remove one to skip it (e.g. for a quick test run).
+  # If a model's library is not installed, the pipeline skips it and says so.
+  enabled: ["Naive", "Moving average (4 weeks)", "SBA", "SARIMA", "Prophet", "XGBoost", "LightGBM", "LSTM"]
+  sba_alpha: 0.1
+  sarima:
+    p: [0, 1, 2]
+    d: [0, 1]
+    q: [0, 1]
+    seasonal_orders: [[0, 0, 0, 0], [1, 0, 0, 4]]
+  prophet:
+    changepoint_prior_scale: 0.05
+    monthly_fourier_order: 3
+    holiday_lower_window: -7
+    holiday_upper_window: 3
+  xgboost_grid:
+    n_estimators: [200, 500]
+    learning_rate: [0.03, 0.1]
+    max_depth: [3, 5]
+    objective: ["reg:squarederror", "count:poisson"]
+  lightgbm_grid:
+    n_estimators: [200, 500]
+    learning_rate: [0.03, 0.1]
+    num_leaves: [7, 15]
+    min_child_samples: [10, 20]
+    objective: ["regression", "poisson"]
+  lstm:
+    window: 8
+    units: 32
+    dropout: 0.2
+    learning_rate: 0.003
+    epochs: 300
+    patience: 20
+    batch_size: 32
+  tail_methods: ["Naive", "Moving average (4 weeks)", "Moving average (13 weeks)", "SBA"]
+
+inventory:
+  lead_time_weeks: 1                   # ASSUMPTION: supplier delivers next week
+  lead_time_std_weeks: 0.0             # ASSUMPTION: lead time does not vary (sensitivity tested)
+  review_period_weeks: 1               # stock is reviewed and ordered every Monday
+  moq_units: 1                         # ASSUMPTION: minimum order quantity / pack size
+  z_critical: 1.65                     # ~95% cycle service level for parts that stop a repair
+  z_standard: 1.28                     # ~90% cycle service level for other parts
+  shortage_to_holding_cost_ratio: 4    # ASSUMPTION: one lost unit costs 4x holding one unit for a week
+  critical_keywords: [BRAKE, CLUTCH, CHAIN, SPROCKET, CABLE, DISC, BEARING, "SPARK PLUG", BATTERY, TYRE]
+  c_class_review_weeks: 13             # C-class: keep 1 unit if sold in the last 13 weeks
+  sensitivity:
+    lead_times: [1, 2]
+    moqs: [1, 5]
+    lead_time_stds: [0.0, 0.5]
+
+forecast:
+  horizon_weeks: 12
+  dashboard_weeks: 4
