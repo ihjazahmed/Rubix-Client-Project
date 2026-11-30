@@ -1,0 +1,1040 @@
+{
+  "champion": "Moving average (4 weeks)",
+  "selection_reason": "lowest average backtest MAE; the runner-up (LightGBM) is 6.1% worse",
+  "challenger": "LightGBM",
+  "models_compared": [
+    "Naive",
+    "Moving average (4 weeks)",
+    "SBA",
+    "SARIMA",
+    "Prophet",
+    "XGBoost",
+    "LightGBM",
+    "LSTM"
+  ],
+  "models_skipped": {},
+  "best_params": {
+    "XGBoost": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 200,
+      "objective": "reg:squarederror"
+    },
+    "LightGBM": {
+      "learning_rate": 0.03,
+      "min_child_samples": 10,
+      "n_estimators": 200,
+      "num_leaves": 7,
+      "objective": "regression"
+    }
+  },
+  "tail_method": "Moving average (13 weeks)",
+  "a_parts_evaluation": [
+    "ENGINE OIL",
+    "AIR FILTER",
+    "3M OIL",
+    "BRAKE SHOE",
+    "DISC OIL",
+    "OIL FILTER",
+    "DISC PAD",
+    "WHEEL RUBBER",
+    "SPARK PLUG",
+    "CHAIN SPROCKET",
+    "CLUTCH CABLE",
+    "CLUTCH ASSEMBLY",
+    "CLUTCH COVER GASKET",
+    "TANK COVER",
+    "INDICATOR",
+    "SPROCKET BEARING",
+    "SEAT COVER",
+    "TAIL LAMP BULB",
+    "DISC PUMP KIT",
+    "FOOT REST"
+  ],
+  "a_parts_production": [
+    "ENGINE OIL",
+    "AIR FILTER",
+    "3M OIL",
+    "DISC OIL",
+    "BRAKE SHOE",
+    "OIL FILTER",
+    "DISC PAD",
+    "WHEEL RUBBER",
+    "SPARK PLUG",
+    "CHAIN SPROCKET",
+    "SPROCKET RUBBER",
+    "CLUTCH CABLE",
+    "SPROCKET BEARING",
+    "CLUTCH ASSEMBLY",
+    "CLUTCH COVER GASKET",
+    "TANK COVER",
+    "SEAT COVER",
+    "INDICATOR",
+    "DISC PUMP KIT",
+    "DRUM BOLT"
+  ],
+  "segments_evaluation": [
+    {
+      "index": "A",
+      "parts": 20,
+      "% of lines": 75.8
+    },
+    {
+      "index": "B",
+      "parts": 93,
+      "% of lines": 19.2
+    },
+    {
+      "index": "C",
+      "parts": 267,
+      "% of lines": 5.0
+    }
+  ],
+  "segments_forecast_file": {
+    "C": 142,
+    "Discontinued": 136,
+    "B": 91,
+    "New": 21,
+    "A": 20
+  },
+  "folds": {
+    "Backtest 1": [
+      "2018-04-09",
+      "2018-07-02"
+    ],
+    "Backtest 2": [
+      "2018-07-09",
+      "2018-10-01"
+    ],
+    "Test": [
+      "2018-10-08",
+      "2018-12-31"
+    ]
+  },
+  "backtest_summary": [
+    {
+      "Model": "Moving average (4 weeks)",
+      "MAE": 2.6091,
+      "RMSE": 3.9394,
+      "Bias": -0.4688,
+      "WAPE %": 28.3378,
+      "MASE": 1.3078
+    },
+    {
+      "Model": "LightGBM",
+      "MAE": 2.7686,
+      "RMSE": 4.3614,
+      "Bias": -1.2031,
+      "WAPE %": 30.1625,
+      "MASE": 1.4465
+    },
+    {
+      "Model": "SBA",
+      "MAE": 2.8191,
+      "RMSE": 4.3711,
+      "Bias": -1.5436,
+      "WAPE %": 30.3518,
+      "MASE": 1.6387
+    },
+    {
+      "Model": "SARIMA",
+      "MAE": 2.8316,
+      "RMSE": 4.3465,
+      "Bias": -1.239,
+      "WAPE %": 30.4728,
+      "MASE": 1.6914
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 2.8598,
+      "RMSE": 4.602,
+      "Bias": -1.1507,
+      "WAPE %": 31.2548,
+      "MASE": 1.4834
+    },
+    {
+      "Model": "Prophet",
+      "MAE": 2.9541,
+      "RMSE": 4.4074,
+      "Bias": -0.9903,
+      "WAPE %": 31.8472,
+      "MASE": 1.6666
+    },
+    {
+      "Model": "LSTM",
+      "MAE": 3.0579,
+      "RMSE": 4.7543,
+      "Bias": -1.8999,
+      "WAPE %": 32.9657,
+      "MASE": 1.7362
+    },
+    {
+      "Model": "Naive",
+      "MAE": 3.2635,
+      "RMSE": 4.9324,
+      "Bias": -0.2058,
+      "WAPE %": 35.3245,
+      "MASE": 1.5773
+    }
+  ],
+  "test_metrics": [
+    {
+      "Model": "Moving average (4 weeks)",
+      "MAE": 3.7029,
+      "RMSE": 5.8657,
+      "Bias": 0.3894,
+      "WAPE %": 33.5219,
+      "MASE": 1.4071,
+      "MAPE % (unreliable)": 63.7405
+    },
+    {
+      "Model": "LightGBM",
+      "MAE": 3.7364,
+      "RMSE": 5.3988,
+      "Bias": 0.4621,
+      "WAPE %": 33.8254,
+      "MASE": 1.4164,
+      "MAPE % (unreliable)": 66.2604
+    },
+    {
+      "Model": "SBA",
+      "MAE": 3.9265,
+      "RMSE": 6.1155,
+      "Bias": -1.3528,
+      "WAPE %": 35.5462,
+      "MASE": 1.7106,
+      "MAPE % (unreliable)": 54.6074
+    },
+    {
+      "Model": "SARIMA",
+      "MAE": 3.7138,
+      "RMSE": 5.7356,
+      "Bias": -0.1781,
+      "WAPE %": 33.6206,
+      "MASE": 1.4348,
+      "MAPE % (unreliable)": 52.0067
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 3.8171,
+      "RMSE": 5.629,
+      "Bias": 0.4847,
+      "WAPE %": 34.5562,
+      "MASE": 1.42,
+      "MAPE % (unreliable)": 68.5107
+    },
+    {
+      "Model": "Prophet",
+      "MAE": 3.9411,
+      "RMSE": 6.0632,
+      "Bias": -0.1515,
+      "WAPE %": 35.6786,
+      "MASE": 1.5446,
+      "MAPE % (unreliable)": 60.2363
+    },
+    {
+      "Model": "LSTM",
+      "MAE": 4.6246,
+      "RMSE": 7.2183,
+      "Bias": -3.1188,
+      "WAPE %": 41.8665,
+      "MASE": 1.9826,
+      "MAPE % (unreliable)": 50.9302
+    },
+    {
+      "Model": "Naive",
+      "MAE": 4.5577,
+      "RMSE": 7.1077,
+      "Bias": 0.2192,
+      "WAPE %": 41.2604,
+      "MASE": 1.6695,
+      "MAPE % (unreliable)": 73.197
+    }
+  ],
+  "mae_by_fold": [
+    {
+      "Model": "Moving average (4 weeks)",
+      "Backtest 1": 2.2442,
+      "Backtest 2": 2.974,
+      "Test": 3.7029,
+      "Backtest mean": 2.6091,
+      "All-fold mean": 2.9737,
+      "All-fold std": 0.7293
+    },
+    {
+      "Model": "LightGBM",
+      "Backtest 1": 2.4637,
+      "Backtest 2": 3.0736,
+      "Test": 3.7364,
+      "Backtest mean": 2.7686,
+      "All-fold mean": 3.0912,
+      "All-fold std": 0.6365
+    },
+    {
+      "Model": "SBA",
+      "Backtest 1": 2.1869,
+      "Backtest 2": 3.4514,
+      "Test": 3.9265,
+      "Backtest mean": 2.8191,
+      "All-fold mean": 3.1882,
+      "All-fold std": 0.8992
+    },
+    {
+      "Model": "SARIMA",
+      "Backtest 1": 2.1842,
+      "Backtest 2": 3.479,
+      "Test": 3.7138,
+      "Backtest mean": 2.8316,
+      "All-fold mean": 3.1257,
+      "All-fold std": 0.8237
+    },
+    {
+      "Model": "XGBoost",
+      "Backtest 1": 2.6335,
+      "Backtest 2": 3.0861,
+      "Test": 3.8171,
+      "Backtest mean": 2.8598,
+      "All-fold mean": 3.1789,
+      "All-fold std": 0.5973
+    },
+    {
+      "Model": "Prophet",
+      "Backtest 1": 2.329,
+      "Backtest 2": 3.5792,
+      "Test": 3.9411,
+      "Backtest mean": 2.9541,
+      "All-fold mean": 3.2831,
+      "All-fold std": 0.8458
+    },
+    {
+      "Model": "LSTM",
+      "Backtest 1": 2.4106,
+      "Backtest 2": 3.7051,
+      "Test": 4.6246,
+      "Backtest mean": 3.0579,
+      "All-fold mean": 3.5801,
+      "All-fold std": 1.1123
+    },
+    {
+      "Model": "Naive",
+      "Backtest 1": 2.7,
+      "Backtest 2": 3.8269,
+      "Test": 4.5577,
+      "Backtest mean": 3.2635,
+      "All-fold mean": 3.6949,
+      "All-fold std": 0.9359
+    }
+  ],
+  "bootstrap": [
+    {
+      "index": "Moving average (4 weeks)",
+      "test MAE": 3.7029,
+      "95% CI low": 2.747,
+      "95% CI high": 4.8366,
+      "diff vs champion: low": 0.0,
+      "diff vs champion: high": 0.0,
+      "clearly different from champion": false
+    },
+    {
+      "index": "SARIMA",
+      "test MAE": 3.7138,
+      "95% CI low": 2.831,
+      "95% CI high": 4.7899,
+      "diff vs champion: low": -0.2513,
+      "diff vs champion: high": 0.2909,
+      "clearly different from champion": false
+    },
+    {
+      "index": "LightGBM",
+      "test MAE": 3.7364,
+      "95% CI low": 2.9629,
+      "95% CI high": 4.5888,
+      "diff vs champion: low": -0.5295,
+      "diff vs champion: high": 0.5308,
+      "clearly different from champion": false
+    },
+    {
+      "index": "XGBoost",
+      "test MAE": 3.8171,
+      "95% CI low": 3.0344,
+      "95% CI high": 4.7497,
+      "diff vs champion: low": -0.3095,
+      "diff vs champion: high": 0.4748,
+      "clearly different from champion": false
+    },
+    {
+      "index": "SBA",
+      "test MAE": 3.9265,
+      "95% CI low": 3.1755,
+      "95% CI high": 4.8551,
+      "diff vs champion: low": -0.2458,
+      "diff vs champion: high": 0.702,
+      "clearly different from champion": false
+    },
+    {
+      "index": "Prophet",
+      "test MAE": 3.9411,
+      "95% CI low": 3.2563,
+      "95% CI high": 4.8161,
+      "diff vs champion: low": -0.1457,
+      "diff vs champion: high": 0.6235,
+      "clearly different from champion": false
+    },
+    {
+      "index": "Naive",
+      "test MAE": 4.5577,
+      "95% CI low": 3.7267,
+      "95% CI high": 5.3887,
+      "diff vs champion: low": 0.2989,
+      "diff vs champion: high": 1.3828,
+      "clearly different from champion": true
+    },
+    {
+      "index": "LSTM",
+      "test MAE": 4.6246,
+      "95% CI low": 3.8511,
+      "95% CI high": 5.6485,
+      "diff vs champion: low": 0.0533,
+      "diff vs champion: high": 1.6474,
+      "clearly different from champion": true
+    }
+  ],
+  "wilcoxon": [
+    {
+      "compared with": "Naive",
+      "MAE gap (champion - other)": -0.85481,
+      "tied pairs": 17,
+      "raw p-value": 0.00428,
+      "Holm-adjusted p": 0.02995,
+      "verdict (5% level)": "champion better"
+    },
+    {
+      "compared with": "LSTM",
+      "MAE gap (champion - other)": -0.92175,
+      "tied pairs": 0,
+      "raw p-value": 0.03818,
+      "Holm-adjusted p": 0.22906,
+      "verdict (5% level)": "no clear difference"
+    },
+    {
+      "compared with": "XGBoost",
+      "MAE gap (champion - other)": -0.11425,
+      "tied pairs": 0,
+      "raw p-value": 0.15948,
+      "Holm-adjusted p": 0.79739,
+      "verdict (5% level)": "no clear difference"
+    },
+    {
+      "compared with": "LightGBM",
+      "MAE gap (champion - other)": -0.03352,
+      "tied pairs": 0,
+      "raw p-value": 0.38993,
+      "Holm-adjusted p": 1.0,
+      "verdict (5% level)": "no clear difference"
+    },
+    {
+      "compared with": "SBA",
+      "MAE gap (champion - other)": -0.2236,
+      "tied pairs": 0,
+      "raw p-value": 0.42897,
+      "Holm-adjusted p": 1.0,
+      "verdict (5% level)": "no clear difference"
+    },
+    {
+      "compared with": "SARIMA",
+      "MAE gap (champion - other)": -0.0109,
+      "tied pairs": 0,
+      "raw p-value": 0.52045,
+      "Holm-adjusted p": 1.0,
+      "verdict (5% level)": "no clear difference"
+    },
+    {
+      "compared with": "Prophet",
+      "MAE gap (champion - other)": -0.23822,
+      "tied pairs": 0,
+      "raw p-value": 0.83681,
+      "Holm-adjusted p": 1.0,
+      "verdict (5% level)": "no clear difference"
+    }
+  ],
+  "simulation": [
+    {
+      "Policy": "Naive + safety stock",
+      "Fill rate %": 97.841,
+      "Stockout events": 12,
+      "Stockout weeks %": 4.615,
+      "Overstock events": 122,
+      "Overstock weeks %": 50.833,
+      "Excess units": 638.0,
+      "Avg stock on hand (units per part)": 8.219,
+      "Weeks of cover": 0.744,
+      "Lost units": 62.0,
+      "Holding cost": 2137.0,
+      "Shortage cost": 248.0,
+      "Total cost": 2385.0
+    },
+    {
+      "Policy": "Moving average (4 weeks) + safety stock",
+      "Fill rate %": 96.727,
+      "Stockout events": 21,
+      "Stockout weeks %": 8.077,
+      "Overstock events": 98,
+      "Overstock weeks %": 40.833,
+      "Excess units": 397.0,
+      "Avg stock on hand (units per part)": 6.412,
+      "Weeks of cover": 0.58,
+      "Lost units": 94.0,
+      "Holding cost": 1667.0,
+      "Shortage cost": 376.0,
+      "Total cost": 2043.0
+    },
+    {
+      "Policy": "SBA + safety stock",
+      "Fill rate %": 95.091,
+      "Stockout events": 33,
+      "Stockout weeks %": 12.692,
+      "Overstock events": 80,
+      "Overstock weeks %": 33.333,
+      "Excess units": 330.0,
+      "Avg stock on hand (units per part)": 4.792,
+      "Weeks of cover": 0.434,
+      "Lost units": 141.0,
+      "Holding cost": 1246.0,
+      "Shortage cost": 564.0,
+      "Total cost": 1810.0
+    },
+    {
+      "Policy": "SARIMA + safety stock",
+      "Fill rate %": 96.553,
+      "Stockout events": 28,
+      "Stockout weeks %": 10.769,
+      "Overstock events": 86,
+      "Overstock weeks %": 35.833,
+      "Excess units": 361.0,
+      "Avg stock on hand (units per part)": 6.019,
+      "Weeks of cover": 0.545,
+      "Lost units": 99.0,
+      "Holding cost": 1565.0,
+      "Shortage cost": 396.0,
+      "Total cost": 1961.0
+    },
+    {
+      "Policy": "Prophet + safety stock",
+      "Fill rate %": 96.448,
+      "Stockout events": 27,
+      "Stockout weeks %": 10.385,
+      "Overstock events": 89,
+      "Overstock weeks %": 37.083,
+      "Excess units": 410.0,
+      "Avg stock on hand (units per part)": 6.15,
+      "Weeks of cover": 0.557,
+      "Lost units": 102.0,
+      "Holding cost": 1599.0,
+      "Shortage cost": 408.0,
+      "Total cost": 2007.0
+    },
+    {
+      "Policy": "XGBoost + safety stock",
+      "Fill rate %": 98.015,
+      "Stockout events": 12,
+      "Stockout weeks %": 4.615,
+      "Overstock events": 110,
+      "Overstock weeks %": 45.833,
+      "Excess units": 463.0,
+      "Avg stock on hand (units per part)": 6.531,
+      "Weeks of cover": 0.591,
+      "Lost units": 57.0,
+      "Holding cost": 1698.0,
+      "Shortage cost": 228.0,
+      "Total cost": 1926.0
+    },
+    {
+      "Policy": "LightGBM + safety stock",
+      "Fill rate %": 98.294,
+      "Stockout events": 11,
+      "Stockout weeks %": 4.231,
+      "Overstock events": 101,
+      "Overstock weeks %": 42.083,
+      "Excess units": 437.0,
+      "Avg stock on hand (units per part)": 6.315,
+      "Weeks of cover": 0.572,
+      "Lost units": 49.0,
+      "Holding cost": 1642.0,
+      "Shortage cost": 196.0,
+      "Total cost": 1838.0
+    },
+    {
+      "Policy": "LSTM + safety stock",
+      "Fill rate %": 91.156,
+      "Stockout events": 54,
+      "Stockout weeks %": 20.769,
+      "Overstock events": 70,
+      "Overstock weeks %": 29.167,
+      "Excess units": 249.0,
+      "Avg stock on hand (units per part)": 3.531,
+      "Weeks of cover": 0.32,
+      "Lost units": 254.0,
+      "Holding cost": 918.0,
+      "Shortage cost": 1016.0,
+      "Total cost": 1934.0
+    },
+    {
+      "Policy": "Moving average (4 weeks) forecast only (z = 0)",
+      "Fill rate %": 86.595,
+      "Stockout events": 83,
+      "Stockout weeks %": 31.923,
+      "Overstock events": 36,
+      "Overstock weeks %": 15.0,
+      "Excess units": 95.0,
+      "Avg stock on hand (units per part)": 2.323,
+      "Weeks of cover": 0.21,
+      "Lost units": 385.0,
+      "Holding cost": 604.0,
+      "Shortage cost": 1540.0,
+      "Total cost": 2144.0
+    },
+    {
+      "Policy": "Naive forecast only (z = 0)",
+      "Fill rate %": 84.714,
+      "Stockout events": 88,
+      "Stockout weeks %": 33.846,
+      "Overstock events": 53,
+      "Overstock weeks %": 22.083,
+      "Excess units": 134.0,
+      "Avg stock on hand (units per part)": 2.819,
+      "Weeks of cover": 0.255,
+      "Lost units": 439.0,
+      "Holding cost": 733.0,
+      "Shortage cost": 1756.0,
+      "Total cost": 2489.0
+    },
+    {
+      "Policy": "Rule of thumb: max of last 4 weeks",
+      "Fill rate %": 94.394,
+      "Stockout events": 38,
+      "Stockout weeks %": 14.615,
+      "Overstock events": 84,
+      "Overstock weeks %": 35.0,
+      "Excess units": 316.0,
+      "Avg stock on hand (units per part)": 5.35,
+      "Weeks of cover": 0.484,
+      "Lost units": 161.0,
+      "Holding cost": 1391.0,
+      "Shortage cost": 644.0,
+      "Total cost": 2035.0
+    }
+  ],
+  "target_check": [
+    {
+      "baseline": "Naive + safety stock",
+      "event": "Stockout events",
+      "baseline events": 12,
+      "selected model events": 21,
+      "change %": 75.0,
+      "meets -20% target": false
+    },
+    {
+      "baseline": "Naive + safety stock",
+      "event": "Overstock events",
+      "baseline events": 122,
+      "selected model events": 98,
+      "change %": -19.7,
+      "meets -20% target": false
+    },
+    {
+      "baseline": "Naive forecast only (z = 0)",
+      "event": "Stockout events",
+      "baseline events": 88,
+      "selected model events": 21,
+      "change %": -76.1,
+      "meets -20% target": true
+    },
+    {
+      "baseline": "Naive forecast only (z = 0)",
+      "event": "Overstock events",
+      "baseline events": 53,
+      "selected model events": 98,
+      "change %": 84.9,
+      "meets -20% target": false
+    }
+  ],
+  "target_met": false,
+  "service_level_tradeoff": [
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 0.0,
+      "Stockout events": 83,
+      "Overstock events": 36,
+      "Avg stock on hand (units per part)": 2.32,
+      "Fill rate %": 86.59
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 0.5,
+      "Stockout events": 48,
+      "Overstock events": 61,
+      "Avg stock on hand (units per part)": 3.62,
+      "Fill rate %": 92.13
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 1.0,
+      "Stockout events": 31,
+      "Overstock events": 85,
+      "Avg stock on hand (units per part)": 4.97,
+      "Fill rate %": 95.02
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 1.28,
+      "Stockout events": 22,
+      "Overstock events": 91,
+      "Avg stock on hand (units per part)": 5.88,
+      "Fill rate %": 96.31
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 1.65,
+      "Stockout events": 17,
+      "Overstock events": 106,
+      "Avg stock on hand (units per part)": 7.05,
+      "Fill rate %": 97.18
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 2.0,
+      "Stockout events": 11,
+      "Overstock events": 118,
+      "Avg stock on hand (units per part)": 8.13,
+      "Fill rate %": 98.05
+    },
+    {
+      "model": "Moving average (4 weeks)",
+      "z": 2.5,
+      "Stockout events": 8,
+      "Overstock events": 135,
+      "Avg stock on hand (units per part)": 9.85,
+      "Fill rate %": 98.85
+    },
+    {
+      "model": "Naive",
+      "z": 0.0,
+      "Stockout events": 88,
+      "Overstock events": 53,
+      "Avg stock on hand (units per part)": 2.82,
+      "Fill rate %": 84.71
+    },
+    {
+      "model": "Naive",
+      "z": 0.5,
+      "Stockout events": 49,
+      "Overstock events": 77,
+      "Avg stock on hand (units per part)": 4.63,
+      "Fill rate %": 92.76
+    },
+    {
+      "model": "Naive",
+      "z": 1.0,
+      "Stockout events": 22,
+      "Overstock events": 96,
+      "Avg stock on hand (units per part)": 6.48,
+      "Fill rate %": 96.38
+    },
+    {
+      "model": "Naive",
+      "z": 1.28,
+      "Stockout events": 15,
+      "Overstock events": 108,
+      "Avg stock on hand (units per part)": 7.52,
+      "Fill rate %": 97.35
+    },
+    {
+      "model": "Naive",
+      "z": 1.65,
+      "Stockout events": 10,
+      "Overstock events": 128,
+      "Avg stock on hand (units per part)": 9.05,
+      "Fill rate %": 98.47
+    },
+    {
+      "model": "Naive",
+      "z": 2.0,
+      "Stockout events": 7,
+      "Overstock events": 145,
+      "Avg stock on hand (units per part)": 10.58,
+      "Fill rate %": 99.09
+    },
+    {
+      "model": "Naive",
+      "z": 2.5,
+      "Stockout events": 2,
+      "Overstock events": 167,
+      "Avg stock on hand (units per part)": 12.62,
+      "Fill rate %": 99.62
+    }
+  ],
+  "recursive_summary": [
+    {
+      "method": "LightGBM",
+      "weeks 1-4: one-week-ahead MAE": 2.8514,
+      "weeks 1-4: recursive MAE": 2.8371,
+      "weeks 5-12: one-week-ahead MAE": 3.7288,
+      "weeks 5-12: recursive MAE": 4.0169,
+      "extra error from recursion, weeks 5-12 %": 7.7261
+    },
+    {
+      "method": "Moving average (4 weeks)",
+      "weeks 1-4: one-week-ahead MAE": 2.6375,
+      "weeks 1-4: recursive MAE": 2.6188,
+      "weeks 5-12: one-week-ahead MAE": 3.7664,
+      "weeks 5-12: recursive MAE": 4.1047,
+      "extra error from recursion, weeks 5-12 %": 8.9815
+    },
+    {
+      "method": "XGBoost",
+      "weeks 1-4: one-week-ahead MAE": 2.9173,
+      "weeks 1-4: recursive MAE": 2.9519,
+      "weeks 5-12: one-week-ahead MAE": 3.758,
+      "weeks 5-12: recursive MAE": 4.6125,
+      "extra error from recursion, weeks 5-12 %": 22.7378
+    }
+  ],
+  "tail_backtest": [
+    {
+      "Model": "Moving average (13 weeks)",
+      "MAE": 0.6051,
+      "RMSE": 1.0513,
+      "Bias": -0.099,
+      "WAPE %": 111.3118,
+      "MASE": 1.663
+    },
+    {
+      "Model": "SBA",
+      "MAE": 0.6118,
+      "RMSE": 1.1047,
+      "Bias": -0.1606,
+      "WAPE %": 113.1288,
+      "MASE": 1.7091
+    },
+    {
+      "Model": "Moving average (4 weeks)",
+      "MAE": 0.6231,
+      "RMSE": 1.0235,
+      "Bias": -0.0491,
+      "WAPE %": 114.5915,
+      "MASE": 1.6541
+    },
+    {
+      "Model": "Naive",
+      "MAE": 0.7419,
+      "RMSE": 1.282,
+      "Bias": -0.0182,
+      "WAPE %": 137.3691,
+      "MASE": 1.8946
+    }
+  ],
+  "tail_strategy": [
+    {
+      "index": "B-class (93 parts, Moving average (13 weeks) + safety stock)",
+      "Fill rate %": 93.86,
+      "Stockout weeks %": 2.978,
+      "Overstock weeks %": 72.133,
+      "Avg stock on hand (units per part)": 1.691,
+      "Lost units": 63.0
+    },
+    {
+      "index": "C-class (267 parts, keep 1 unit if sold in last 13 weeks)",
+      "Fill rate %": 67.702,
+      "Stockout weeks %": 1.325,
+      "Overstock weeks %": 38.889,
+      "Avg stock on hand (units per part)": 0.42,
+      "Lost units": 52.0
+    }
+  ],
+  "feature_importance": {
+    "rolling_mean_4": 1.061,
+    "rolling_mean_12": 1.0503,
+    "part_code": 0.853,
+    "rolling_mean_8": 0.4999,
+    "lag_8": 0.3872,
+    "lag_1": 0.2579,
+    "lag_2": 0.1112,
+    "lag_4": 0.0938,
+    "lag_3": 0.0336,
+    "part_mean_demand": 0.0156,
+    "km_share_20k_30k_last4w": 0.0143,
+    "km_share_10k_20k_last4w": 0.0128,
+    "km_share_1k_5k_last4w": 0.0091,
+    "festival_week": 0.0023,
+    "month": 0.0006
+  },
+  "eda_findings": [
+    "Workshop footfall drives demand: weekly job cards vs part lines Pearson r = 0.73.",
+    "Demand grew +60% from July 2018 compared with before.",
+    "Concentration: top 20 parts = 75.9% of lines; 29 of 410 parts cover 80%.",
+    "Vehicle mix: BAJAJ PULSAR 150 = 31.3% of part lines; top 3 models = 55.0%.",
+    "Season: post-monsoon rate is 1.16x the seasonal average per working day.",
+    "Festivals: average uplift vs neighbouring weeks -6.1% - no consistent festival rush.",
+    "Service type: 51% of job cards are periodic services.",
+    "Day of week: Saturday is the busiest day (1.38x average); weekly totals remove this.",
+    "Patterns: 14 of the top 20 parts are smooth; 97% of all parts are not smooth.",
+    "Structural breaks: 8 parts flagged by the level-shift rule (likely billing changes)."
+  ],
+  "festival_effect": [
+    {
+      "festival": "Ganesh Chaturthi 2017",
+      "lines/week in festival window": 118.5,
+      "lines/week in neighbouring weeks": 165.0,
+      "uplift %": -28.2
+    },
+    {
+      "festival": "Dussehra 2017",
+      "lines/week in festival window": 170.5,
+      "lines/week in neighbouring weeks": 166.1,
+      "uplift %": 2.6
+    },
+    {
+      "festival": "Diwali 2017",
+      "lines/week in festival window": 184.5,
+      "lines/week in neighbouring weeks": 186.6,
+      "uplift %": -1.1
+    },
+    {
+      "festival": "Ganesh Chaturthi 2018",
+      "lines/week in festival window": 325.0,
+      "lines/week in neighbouring weeks": 286.2,
+      "uplift %": 13.5
+    },
+    {
+      "festival": "Dussehra 2018",
+      "lines/week in festival window": 317.0,
+      "lines/week in neighbouring weeks": 290.1,
+      "uplift %": 9.3
+    },
+    {
+      "festival": "Diwali 2018",
+      "lines/week in festival window": 234.5,
+      "lines/week in neighbouring weeks": 349.2,
+      "uplift %": -32.9
+    }
+  ],
+  "decision_log": [
+    {
+      "Item": "CSV format",
+      "Evidence": "Rows wrapped in quotes, ';' separator",
+      "Decision": "Line-level text cleaning before read_csv",
+      "Effect": "28482 rows parsed, 0 lost"
+    },
+    {
+      "Item": "Raw data",
+      "Evidence": "Need an untouched copy",
+      "Decision": "raw_df never changed; MD5 recorded; checked at the end",
+      "Effect": "946575324caae0d2a283d1045e441cab"
+    },
+    {
+      "Item": "Missing part name",
+      "Evidence": "34 rows",
+      "Decision": "Removed - the target is unknown",
+      "Effect": "34 rows removed"
+    },
+    {
+      "Item": "Invoice before job card",
+      "Evidence": "5 lines, 1 day early",
+      "Decision": "Kept; invoice date is the demand date",
+      "Effect": "No effect beyond 1 day"
+    },
+    {
+      "Item": "Duplicate rows",
+      "Evidence": "383 extra copies",
+      "Decision": "Kept as quantity; sensitivity tested",
+      "Effect": "Top-20 demand -1.8% if removed"
+    },
+    {
+      "Item": "Spelling variants",
+      "Evidence": "502 raw names",
+      "Decision": "Word-level dictionary in config.yaml",
+      "Effect": "488 clean names"
+    },
+    {
+      "Item": "Line classification",
+      "Evidence": "Invoices mix parts, services and fees",
+      "Decision": "Overrides + admin + service keywords; review file",
+      "Effect": "18294 spare-part lines"
+    },
+    {
+      "Item": "KM outliers",
+      "Evidence": "35 lines above 150,000 km",
+      "Decision": "KM set to Unknown (gap in the data)",
+      "Effect": "6 job cards Unknown"
+    },
+    {
+      "Item": "Zero KM readings",
+      "Evidence": "841 lines",
+      "Decision": "Kept in 0-1k bin",
+      "Effect": "Limitation noted"
+    },
+    {
+      "Item": "Masked vehicle numbers",
+      "Evidence": "158 numbers used by >1 model",
+      "Decision": "Job-card key includes customer, model, KM",
+      "Effect": "4153 job cards"
+    },
+    {
+      "Item": "Service centre",
+      "Evidence": "No centre column",
+      "Decision": "Single centre NEWX_SC_01 (assumption)",
+      "Effect": "To confirm with client"
+    },
+    {
+      "Item": "Partial first week",
+      "Evidence": "Week of 29 May 2017 has 2 days",
+      "Decision": "Dropped",
+      "Effect": "83 full weeks"
+    },
+    {
+      "Item": "No quantity column",
+      "Evidence": "Demand unit unknown",
+      "Decision": "1 invoice line = 1 unit (proxy)",
+      "Effect": "Stated in the forecast file"
+    }
+  ],
+  "data_info": {
+    "rows_missing_name": 34,
+    "negative_turnaround": 5,
+    "km_outlier_lines": 35,
+    "unknown_job_cards": 6,
+    "zero_km_lines": 841,
+    "raw_names": 502,
+    "clean_names": 488,
+    "job_cards": 4153,
+    "avg_lines_per_job": 6.849987960510474,
+    "spare_part_lines": 18294,
+    "duplicate_total_change_pct": -1.7598493626882927,
+    "n_weeks": 83,
+    "n_parts": 410
+  },
+  "forecast_rows": 4920,
+  "data_md5": "946575324caae0d2a283d1045e441cab",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "libraries": {
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.1",
+      "seaborn": "0.13.2",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "joblib": "1.5.3",
+      "pyyaml": "6.0.4",
+      "statsmodels": "0.15.0",
+      "prophet": "1.5.0",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "tensorflow": "2.22.0-rc0",
+      "reportlab": "5.1.2",
+      "streamlit": "1.67.0"
+    }
+  },
+  "decision_text": "SELECTED MODEL FOR THE A-CLASS PARTS: Moving average (4 weeks)\nRule: lowest mean MAE over Backtest 1 and 2 (tie within 2% -> lower RMSE). Reason: lowest average backtest MAE; the runner-up (LightGBM) is 6.1% worse.\n\nBacktest (selection data): MAE 2.61, RMSE 3.94, bias -0.47, MASE 1.31.\nTest fold (confirmation):  MAE 3.70 (95% CI 2.75-4.84), rank 1 of 8 on test MAE.\nModels the bootstrap cannot separate from it on test MAE: SARIMA, LightGBM, XGBoost, SBA, Prophet.\n\nInventory simulation on the test fold (same policy for every forecast):\n  Moving average (4 weeks): fill rate 96.7%, stockout events 21, overstock events 98, avg stock 6.4, total cost 2043\n  Naive: fill rate 97.8%, stockout events 12, overstock events 122, avg stock 8.2, total cost 2385\n  Rule of thumb: fill rate 94.4%, stockout events 38, overstock events 84, avg stock 5.3, total cost 2035\n\nProject target (-20% stockout AND overstock events vs Naive + safety stock): stockouts +75.0%, overstock -19.7% -> NOT MET.\n\nChallenger kept in the package for monthly comparison: LightGBM.\nB-class method: Moving average (13 weeks). C-class: min-max (1 unit if sold recently).\nModels skipped (library missing): none."
+}

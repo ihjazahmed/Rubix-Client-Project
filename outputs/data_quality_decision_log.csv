@@ -1,0 +1,14 @@
+Item,Evidence,Decision,Effect
+CSV format,"Rows wrapped in quotes, ';' separator",Line-level text cleaning before read_csv,"28482 rows parsed, 0 lost"
+Raw data,Need an untouched copy,raw_df never changed; MD5 recorded; checked at the end,946575324caae0d2a283d1045e441cab
+Missing part name,34 rows,Removed - the target is unknown,34 rows removed
+Invoice before job card,"5 lines, 1 day early",Kept; invoice date is the demand date,No effect beyond 1 day
+Duplicate rows,383 extra copies,Kept as quantity; sensitivity tested,Top-20 demand -1.8% if removed
+Spelling variants,502 raw names,Word-level dictionary in config.yaml,488 clean names
+Line classification,"Invoices mix parts, services and fees",Overrides + admin + service keywords; review file,18294 spare-part lines
+KM outliers,"35 lines above 150,000 km",KM set to Unknown (gap in the data),6 job cards Unknown
+Zero KM readings,841 lines,Kept in 0-1k bin,Limitation noted
+Masked vehicle numbers,158 numbers used by >1 model,"Job-card key includes customer, model, KM",4153 job cards
+Service centre,No centre column,Single centre NEWX_SC_01 (assumption),To confirm with client
+Partial first week,Week of 29 May 2017 has 2 days,Dropped,83 full weeks
+No quantity column,Demand unit unknown,1 invoice line = 1 unit (proxy),Stated in the forecast file

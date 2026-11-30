@@ -1,0 +1,344 @@
+{
+  "project": {
+    "name": "Spare Parts Inventory Forecasting (PRCL-0027, client: NewX Services)",
+    "author": "Ihjaz Ahmed",
+    "random_state": 42,
+    "service_centre": "NEWX_SC_01"
+  },
+  "paths": {
+    "raw_data": "data/raw/inventory_forecasting.csv",
+    "processed_dir": "data/processed",
+    "outputs_dir": "outputs",
+    "figures_dir": "outputs/figures",
+    "models_dir": "models",
+    "reports_dir": "reports"
+  },
+  "database": {
+    "name": "project_service_data",
+    "table": "service_data"
+  },
+  "data": {
+    "date_format": "%d-%m-%y",
+    "first_full_week": "2017-06-05",
+    "latest_valid_date": "2026-11-01",
+    "km_outlier_threshold": 150000,
+    "km_bin_edges": [
+      -1,
+      1000,
+      5000,
+      10000,
+      20000,
+      30000,
+      50000
+    ],
+    "km_bin_labels": [
+      "0-1k",
+      "1k-5k",
+      "5k-10k",
+      "10k-20k",
+      "20k-30k",
+      "30k-50k",
+      "50k+"
+    ],
+    "bengaluru_rto_codes": [
+      "KA01",
+      "KA02",
+      "KA03",
+      "KA04",
+      "KA05",
+      "KA41",
+      "KA50",
+      "KA51",
+      "KA52",
+      "KA53"
+    ],
+    "job_card_keys": [
+      "vehicle_no",
+      "business_partner_name",
+      "vehicle_model",
+      "job_card_date",
+      "current_km_reading"
+    ]
+  },
+  "cleaning": {
+    "spelling_fixes": {
+      "OVERHUAL": "OVERHAUL",
+      "DISK": "DISC",
+      "TIMMING": "TIMING",
+      "CYLENDER": "CYLINDER",
+      "GRAINDING": "GRINDING",
+      "ACCELATOR": "ACCELERATOR",
+      "VISIOR": "VISOR",
+      "RACTIFIER": "RECTIFIER",
+      "DOOM": "DOME",
+      "LENSE": "LENS",
+      "WIELDING": "WELDING",
+      "REPALCEMENT": "REPLACEMENT",
+      "LABOR": "LABOUR",
+      "GUAGE": "GAUGE",
+      "SPPEDOMETER": "SPEEDOMETER",
+      "MUDGAURD": "MUDGUARD",
+      "BREAK": "BRAKE",
+      "ASSMEBLY": "ASSEMBLY",
+      "ASSEBLY": "ASSEMBLY",
+      "TARMINAL": "TERMINAL"
+    },
+    "service_keywords": [
+      "SERVICE",
+      "LUBRICATION",
+      "POLISH",
+      "CHECKUP",
+      "CHECK",
+      "OVERHAUL",
+      "LABOUR",
+      "WASHING",
+      "GRINDING",
+      "RESET",
+      "BEND",
+      "CLEANING",
+      "CHARGE",
+      "CHARGES",
+      "REPLACEMENT",
+      "CONSUMABLES",
+      "WORK",
+      "REPAIR",
+      "WELDING",
+      "FITTING",
+      "ALIGNMENT",
+      "PAINTING",
+      "ADJUSTMENT",
+      "COATING",
+      "PUNCHER",
+      "THREADING",
+      "REBORE",
+      "DENT",
+      "REMOVAL",
+      "CONDITION"
+    ],
+    "admin_keywords": [
+      "FEES",
+      "TAX",
+      "INSURANCE",
+      "PAYMENT",
+      "EXPENSES",
+      "CARD",
+      "SHOW"
+    ],
+    "class_overrides": {
+      "TYRE REPLACEMENT": "Spare part",
+      "DOME REPLACEMENT": "Spare part",
+      "VISOR WITH LABOUR": "Spare part",
+      "SERVICE AND ONE WAY CLUTCH BUSH KIT": "Spare part",
+      "PETROL": "Fee/Admin",
+      "PULSAR RS 200 ABS": "Fee/Admin"
+    }
+  },
+  "calendar": {
+    "season_map": {
+      "12": "Winter",
+      "1": "Winter",
+      "2": "Winter",
+      "3": "Summer",
+      "4": "Summer",
+      "5": "Summer",
+      "6": "Monsoon",
+      "7": "Monsoon",
+      "8": "Monsoon",
+      "9": "Monsoon",
+      "10": "Post-monsoon",
+      "11": "Post-monsoon"
+    },
+    "season_order": [
+      "Summer",
+      "Monsoon",
+      "Post-monsoon",
+      "Winter"
+    ],
+    "festivals": {
+      "Ganesh Chaturthi 2017": "2017-08-25",
+      "Dussehra 2017": "2017-09-30",
+      "Diwali 2017": "2017-10-19",
+      "Ganesh Chaturthi 2018": "2018-09-13",
+      "Dussehra 2018": "2018-10-19",
+      "Diwali 2018": "2018-11-07",
+      "Sankranti 2019": "2019-01-15"
+    }
+  },
+  "segmentation": {
+    "n_a_class_parts": 20,
+    "b_class_cum_share": 95.0,
+    "new_part_weeks": 8,
+    "discontinued_weeks": 26,
+    "level_shift": {
+      "recent_weeks": 13,
+      "ratio": 3.0,
+      "min_level": 1.0
+    }
+  },
+  "features": {
+    "lags": [
+      1,
+      2,
+      3,
+      4,
+      8
+    ],
+    "rolling_windows": [
+      4,
+      8,
+      12
+    ],
+    "signal_window": 4
+  },
+  "evaluation": {
+    "fold_weeks": 13,
+    "n_folds": 3,
+    "warmup_weeks": 8,
+    "selection_tolerance": 0.02,
+    "bootstrap_samples": 2000,
+    "target_reduction_pct": 20
+  },
+  "models": {
+    "enabled": [
+      "Naive",
+      "Moving average (4 weeks)",
+      "SBA",
+      "SARIMA",
+      "Prophet",
+      "XGBoost",
+      "LightGBM",
+      "LSTM"
+    ],
+    "sba_alpha": 0.1,
+    "sarima": {
+      "p": [
+        0,
+        1,
+        2
+      ],
+      "d": [
+        0,
+        1
+      ],
+      "q": [
+        0,
+        1
+      ],
+      "seasonal_orders": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "prophet": {
+      "changepoint_prior_scale": 0.05,
+      "monthly_fourier_order": 3,
+      "holiday_lower_window": -7,
+      "holiday_upper_window": 3
+    },
+    "xgboost_grid": {
+      "n_estimators": [
+        200,
+        500
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "max_depth": [
+        3,
+        5
+      ],
+      "objective": [
+        "reg:squarederror",
+        "count:poisson"
+      ]
+    },
+    "lightgbm_grid": {
+      "n_estimators": [
+        200,
+        500
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "num_leaves": [
+        7,
+        15
+      ],
+      "min_child_samples": [
+        10,
+        20
+      ],
+      "objective": [
+        "regression",
+        "poisson"
+      ]
+    },
+    "lstm": {
+      "window": 8,
+      "units": 32,
+      "dropout": 0.2,
+      "learning_rate": 0.003,
+      "epochs": 300,
+      "patience": 20,
+      "batch_size": 32
+    },
+    "tail_methods": [
+      "Naive",
+      "Moving average (4 weeks)",
+      "Moving average (13 weeks)",
+      "SBA"
+    ]
+  },
+  "inventory": {
+    "lead_time_weeks": 1,
+    "lead_time_std_weeks": 0.0,
+    "review_period_weeks": 1,
+    "moq_units": 1,
+    "z_critical": 1.65,
+    "z_standard": 1.28,
+    "shortage_to_holding_cost_ratio": 4,
+    "critical_keywords": [
+      "BRAKE",
+      "CLUTCH",
+      "CHAIN",
+      "SPROCKET",
+      "CABLE",
+      "DISC",
+      "BEARING",
+      "SPARK PLUG",
+      "BATTERY",
+      "TYRE"
+    ],
+    "c_class_review_weeks": 13,
+    "sensitivity": {
+      "lead_times": [
+        1,
+        2
+      ],
+      "moqs": [
+        1,
+        5
+      ],
+      "lead_time_stds": [
+        0.0,
+        0.5
+      ]
+    }
+  },
+  "forecast": {
+    "horizon_weeks": 12,
+    "dashboard_weeks": 4
+  }
+}

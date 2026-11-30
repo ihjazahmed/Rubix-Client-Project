@@ -1,0 +1,5 @@
+baseline,event,baseline events,selected model events,change %,meets -20% target
+Naive + safety stock,Stockout events,12,21,75.0,False
+Naive + safety stock,Overstock events,122,98,-19.7,False
+Naive forecast only (z = 0),Stockout events,88,21,-76.1,True
+Naive forecast only (z = 0),Overstock events,53,98,84.9,False

@@ -1,0 +1,17 @@
+SELECTED MODEL FOR THE A-CLASS PARTS: Moving average (4 weeks)
+Rule: lowest mean MAE over Backtest 1 and 2 (tie within 2% -> lower RMSE). Reason: lowest average backtest MAE; the runner-up (LightGBM) is 6.1% worse.
+
+Backtest (selection data): MAE 2.61, RMSE 3.94, bias -0.47, MASE 1.31.
+Test fold (confirmation):  MAE 3.70 (95% CI 2.75-4.84), rank 1 of 8 on test MAE.
+Models the bootstrap cannot separate from it on test MAE: SARIMA, LightGBM, XGBoost, SBA, Prophet.
+
+Inventory simulation on the test fold (same policy for every forecast):
+  Moving average (4 weeks): fill rate 96.7%, stockout events 21, overstock events 98, avg stock 6.4, total cost 2043
+  Naive: fill rate 97.8%, stockout events 12, overstock events 122, avg stock 8.2, total cost 2385
+  Rule of thumb: fill rate 94.4%, stockout events 38, overstock events 84, avg stock 5.3, total cost 2035
+
+Project target (-20% stockout AND overstock events vs Naive + safety stock): stockouts +75.0%, overstock -19.7% -> NOT MET.
+
+Challenger kept in the package for monthly comparison: LightGBM.
+B-class method: Moving average (13 weeks). C-class: min-max (1 unit if sold recently).
+Models skipped (library missing): none.

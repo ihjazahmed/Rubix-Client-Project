@@ -1,0 +1,489 @@
+part_name,line_type,class_rule,lines
+PETROL,Fee/Admin,override,13
+EX SHOW ROOM,Fee/Admin,admin keyword: SHOW,4
+LIFE TIME TAX,Fee/Admin,admin keyword: TAX,4
+RC CARD,Fee/Admin,admin keyword: CARD,4
+ADD ON FEES,Fee/Admin,admin keyword: FEES,3
+REGISTER FEES,Fee/Admin,admin keyword: FEES,3
+INSURANCE,Fee/Admin,admin keyword: INSURANCE,1
+PAYMENT,Fee/Admin,admin keyword: PAYMENT,1
+PULSAR RS 200 ABS,Fee/Admin,override,1
+REGISTER EXPENSES,Fee/Admin,admin keyword: EXPENSES,1
+CHAIN LUBRICATION,Service/Labour,service keyword: LUBRICATION,3441
+GENERAL SERVICE,Service/Labour,service keyword: SERVICE,2142
+CONSUMABLES,Service/Labour,service keyword: CONSUMABLES,1595
+POLISH,Service/Labour,service keyword: POLISH,1245
+AIR FILTER CHECKUP,Service/Labour,service keyword: CHECKUP,467
+CHAIN OVERHAUL,Service/Labour,service keyword: OVERHAUL,284
+CLUTCH OVERHAUL,Service/Labour,service keyword: OVERHAUL,163
+LABOUR,Service/Labour,service keyword: LABOUR,131
+DISC OVERHAUL,Service/Labour,service keyword: OVERHAUL,79
+FORK OVERHAUL,Service/Labour,service keyword: OVERHAUL,72
+VALVE GRINDING,Service/Labour,service keyword: GRINDING,63
+WASHING,Service/Labour,service keyword: WASHING,52
+CRANK RESET,Service/Labour,service keyword: RESET,49
+ENGINE LABOUR,Service/Labour,service keyword: LABOUR,49
+FORK BEND,Service/Labour,service keyword: BEND,49
+COIL CHECK,Service/Labour,service keyword: CHECK,45
+TANK CLEANING,Service/Labour,service keyword: CLEANING,20
+WIRING CHECKUP,Service/Labour,service keyword: CHECKUP,20
+BATTERY CHARGE,Service/Labour,service keyword: CHARGE,19
+WHEEL BEND,Service/Labour,service keyword: BEND,18
+SERVICE,Service/Labour,service keyword: SERVICE,12
+TEFLON COATING,Service/Labour,service keyword: COATING,8
+BRAKE ADJUSTMENT,Service/Labour,service keyword: ADJUSTMENT,7
+WELDING,Service/Labour,service keyword: WELDING,7
+ENGINE WORK,Service/Labour,service keyword: WORK,5
+STOPPER WELDING,Service/Labour,service keyword: WELDING,5
+WHEEL ALIGNMENT,Service/Labour,service keyword: ALIGNMENT,5
+PUNCHER,Service/Labour,service keyword: PUNCHER,4
+REBORE,Service/Labour,service keyword: REBORE,4
+TANK DENT,Service/Labour,service keyword: DENT,4
+TIMING CHAIN OVERHAUL,Service/Labour,service keyword: OVERHAUL,4
+WIRING LABOUR,Service/Labour,service keyword: LABOUR,4
+CASE WELDING,Service/Labour,service keyword: WELDING,3
+COIL LABOUR,Service/Labour,service keyword: LABOUR,3
+BOLT WELDING,Service/Labour,service keyword: WELDING,2
+CARBURETOR CLEANING,Service/Labour,service keyword: CLEANING,2
+ENGINE CASE WELDING,Service/Labour,service keyword: WELDING,2
+FORK LABOUR,Service/Labour,service keyword: LABOUR,2
+MAGNET OVERHAUL,Service/Labour,service keyword: OVERHAUL,2
+MIRROR ADJUSTMENT,Service/Labour,service keyword: ADJUSTMENT,2
+THREADING,Service/Labour,service keyword: THREADING,2
+BEARING WELDING,Service/Labour,service keyword: WELDING,1
+BOLT REMOVAL,Service/Labour,service keyword: REMOVAL,1
+CLUTCH ADJUSTMENT,Service/Labour,service keyword: ADJUSTMENT,1
+CLUTCH REPLACEMENT,Service/Labour,service keyword: REPLACEMENT,1
+COIL OVERHAUL,Service/Labour,service keyword: OVERHAUL,1
+CONE SET OVERHAUL,Service/Labour,service keyword: OVERHAUL,1
+ENGINE OVERHAUL,Service/Labour,service keyword: OVERHAUL,1
+ENGINE RE CONDITION,Service/Labour,service keyword: CONDITION,1
+FITTING LABOUR,Service/Labour,"service keyword: FITTING, LABOUR",1
+FOG LAMP FITTING,Service/Labour,service keyword: FITTING,1
+FUEL GAUGE OVERHAUL,Service/Labour,service keyword: OVERHAUL,1
+GEAR LEVER WELDING,Service/Labour,service keyword: WELDING,1
+HANDLEBAR THREADING,Service/Labour,service keyword: THREADING,1
+HEAD CAP LABOUR,Service/Labour,service keyword: LABOUR,1
+HORN FITTING CHARGE,Service/Labour,"service keyword: CHARGE, FITTING",1
+LIGHT FITTING CHARGE,Service/Labour,"service keyword: CHARGE, FITTING",1
+LIGHT FITTING LABOUR,Service/Labour,"service keyword: FITTING, LABOUR",1
+MAGWHEEL BEND,Service/Labour,service keyword: BEND,1
+PICKUP CHARGES,Service/Labour,service keyword: CHARGES,1
+RADIATOR OVERHAUL,Service/Labour,service keyword: OVERHAUL,1
+SEAT FITTING CHARGE,Service/Labour,"service keyword: CHARGE, FITTING",1
+SILENCER WELDING,Service/Labour,service keyword: WELDING,1
+STAND WELDING,Service/Labour,service keyword: WELDING,1
+TAPPED WELDING,Service/Labour,service keyword: WELDING,1
+WASHING AND LABOUR,Service/Labour,"service keyword: LABOUR, WASHING",1
+WASHING AND POLISH,Service/Labour,"service keyword: POLISH, WASHING",1
+WIRING CHECK WITH LABOUR,Service/Labour,"service keyword: CHECK, LABOUR",1
+ENGINE OIL,Spare part,default (no keyword),3802
+AIR FILTER,Spare part,default (no keyword),1715
+3M OIL,Spare part,default (no keyword),1628
+DISC OIL,Spare part,default (no keyword),991
+BRAKE SHOE,Spare part,default (no keyword),965
+OIL FILTER,Spare part,default (no keyword),821
+DISC PAD,Spare part,default (no keyword),638
+WHEEL RUBBER,Spare part,default (no keyword),521
+SPARK PLUG,Spare part,default (no keyword),421
+CHAIN SPROCKET,Spare part,default (no keyword),396
+SPROCKET RUBBER,Spare part,default (no keyword),347
+CLUTCH CABLE,Spare part,default (no keyword),341
+SPROCKET BEARING,Spare part,default (no keyword),314
+CLUTCH ASSEMBLY,Spare part,default (no keyword),212
+CLUTCH COVER GASKET,Spare part,default (no keyword),190
+TANK COVER,Spare part,default (no keyword),134
+SEAT COVER,Spare part,default (no keyword),119
+INDICATOR,Spare part,default (no keyword),110
+DISC PUMP KIT,Spare part,default (no keyword),104
+DRUM BOLT,Spare part,default (no keyword),103
+TAIL LAMP BULB,Spare part,default (no keyword),101
+FOOT REST,Spare part,default (no keyword),99
+CLUTCH LEVER,Spare part,default (no keyword),98
+FORK OIL,Spare part,default (no keyword),95
+MIRROR,Spare part,default (no keyword),91
+BATTERY,Spare part,default (no keyword),83
+HEAD LIGHT BULB,Spare part,default (no keyword),79
+TENSIONER,Spare part,default (no keyword),79
+TIMING CHAIN,Spare part,default (no keyword),78
+PARKING BULB,Spare part,default (no keyword),77
+TIMING CHAIN PAD,Spare part,default (no keyword),73
+COOLANT OIL,Spare part,default (no keyword),70
+BRAKE LIGHT SWITCH,Spare part,default (no keyword),68
+VALVE KIT,Spare part,default (no keyword),66
+FORK CONE SET,Spare part,default (no keyword),65
+GEAR SHAFT,Spare part,default (no keyword),64
+VALVE GUIDE,Spare part,default (no keyword),63
+FORK OIL SEAL,Spare part,default (no keyword),58
+CALIPER ASSEMBLY,Spare part,default (no keyword),57
+BORE KIT,Spare part,default (no keyword),56
+HEAD REST,Spare part,default (no keyword),56
+PACKING KIT,Spare part,default (no keyword),56
+LOADING GEAR,Spare part,default (no keyword),53
+MASTER CYLINDER,Spare part,default (no keyword),53
+TYRE,Spare part,default (no keyword),53
+ACCELERATOR CABLE,Spare part,default (no keyword),51
+CRANK SHAFT,Spare part,default (no keyword),50
+ENGINE BEARING,Spare part,default (no keyword),50
+SWITCH,Spare part,default (no keyword),50
+SPEEDOMETER CABLE,Spare part,default (no keyword),48
+ENGINE GUARD,Spare part,default (no keyword),46
+HALF ACCELERATOR,Spare part,default (no keyword),45
+LOCK ARM,Spare part,default (no keyword),43
+DISC PLATE,Spare part,default (no keyword),42
+HEAD LIGHT SWITCH,Spare part,default (no keyword),42
+WIND SHIELD,Spare part,default (no keyword),42
+CLUTCH SWITCH,Spare part,default (no keyword),39
+BUZZER,Spare part,default (no keyword),38
+CHAIN COVER BOLT,Spare part,default (no keyword),38
+VISOR,Spare part,default (no keyword),38
+CRASH GUARD,Spare part,default (no keyword),35
+GRIPPER,Spare part,default (no keyword),34
+HEAD LIGHT DOME,Spare part,default (no keyword),34
+HANDLEBAR,Spare part,default (no keyword),33
+LADIES HANDLE,Spare part,default (no keyword),32
+WHEEL BEARING,Spare part,default (no keyword),31
+DISC LEVER,Spare part,default (no keyword),30
+PICKUP COIL,Spare part,default (no keyword),29
+INDICATOR BULB,Spare part,default (no keyword),28
+LOCK SET,Spare part,default (no keyword),27
+ONE WAY CLUTCH BUSH KIT,Spare part,default (no keyword),27
+STARTER COIL,Spare part,default (no keyword),27
+CHAIN ADJUSTER PLATE,Spare part,default (no keyword),25
+BRAKE CABLE,Spare part,default (no keyword),24
+PETROL TAP,Spare part,default (no keyword),24
+CHAIN SET,Spare part,default (no keyword),23
+GEAR LEVER,Spare part,default (no keyword),23
+FRONT MUDGUARD,Spare part,default (no keyword),22
+PETROL TUBE,Spare part,default (no keyword),22
+CLUTCH BELL REST,Spare part,default (no keyword),21
+YOKE,Spare part,default (no keyword),21
+CARBURETOR DIAPHRAGM RUBBER,Spare part,default (no keyword),20
+MASTER ASSEMBLY,Spare part,default (no keyword),20
+SHIELD RUBBER,Spare part,default (no keyword),19
+TYRE REPLACEMENT,Spare part,override,19
+HANDLE WEIGHT,Spare part,default (no keyword),18
+HEAD RUBBER,Spare part,default (no keyword),18
+OIL SEAL KIT,Spare part,default (no keyword),18
+RECTIFIER,Spare part,default (no keyword),18
+TAIL LAMP ASSEMBLY,Spare part,default (no keyword),18
+GEAR LEVER RUBBER,Spare part,default (no keyword),17
+SIDE STAND,Spare part,default (no keyword),17
+CAM SHAFT,Spare part,default (no keyword),16
+CDI UNIT,Spare part,default (no keyword),16
+HEAD CAP O RING,Spare part,default (no keyword),16
+SILENCER JALL,Spare part,default (no keyword),16
+CARBURETOR ASSEMBLY,Spare part,default (no keyword),15
+DC KIT,Spare part,default (no keyword),15
+HORN,Spare part,default (no keyword),15
+NUMBER PLATE,Spare part,default (no keyword),15
+OIL LENS,Spare part,default (no keyword),15
+FORK OIL AND OIL SEAL,Spare part,default (no keyword),14
+SIDE STAND SPRING,Spare part,default (no keyword),14
+WIRING KIT,Spare part,default (no keyword),14
+BRAKE PEDAL SPRING,Spare part,default (no keyword),13
+BUSH KIT,Spare part,default (no keyword),13
+HEAD LIGHT STAY,Spare part,default (no keyword),13
+KICKER STOPPER,Spare part,default (no keyword),13
+SIDE SHIELD,Spare part,default (no keyword),13
+SPEEDOMETER WORM,Spare part,default (no keyword),13
+BULB,Spare part,default (no keyword),12
+LOW BEAM BULB,Spare part,default (no keyword),12
+WIND SHIELD STICKER,Spare part,default (no keyword),12
+DOME,Spare part,default (no keyword),11
+DOME SCREW KIT,Spare part,default (no keyword),11
+PLUG ADAPTER,Spare part,default (no keyword),11
+REAR CALIPER ASSEMBLY,Spare part,default (no keyword),11
+REAR FOOT REST,Spare part,default (no keyword),11
+SPEEDOMETER,Spare part,default (no keyword),11
+CHAIN ADJUSTER,Spare part,default (no keyword),10
+DISC OIL TOPUP,Spare part,default (no keyword),10
+GEAR AND GB SHAFT OIL SEAL,Spare part,default (no keyword),10
+PAD,Spare part,default (no keyword),10
+SHOCK ABSORBER,Spare part,default (no keyword),10
+TAIL LAMP GLASS,Spare part,default (no keyword),10
+TANK BAG,Spare part,default (no keyword),10
+HALF AXLE,Spare part,default (no keyword),9
+INDICATOR BUZZER,Spare part,default (no keyword),9
+LADIES FOOT REST,Spare part,default (no keyword),9
+SPEEDOMETER CAP,Spare part,default (no keyword),9
+BALANCING GEAR,Spare part,default (no keyword),8
+BATTERY BELT,Spare part,default (no keyword),8
+CLUTCH CAM,Spare part,default (no keyword),8
+FORK ASSEMBLY,Spare part,default (no keyword),8
+GEAR SHAFT OIL SEAL,Spare part,default (no keyword),8
+GRIP HANDLE,Spare part,default (no keyword),8
+SEAT COWL,Spare part,default (no keyword),8
+STEP HOLDER,Spare part,default (no keyword),8
+BRAKE LEVER,Spare part,default (no keyword),7
+BRAKE PEDAL,Spare part,default (no keyword),7
+CHAIN COVER BEADING,Spare part,default (no keyword),7
+CLUTCH CAM SPRING,Spare part,default (no keyword),7
+CONE SET,Spare part,default (no keyword),7
+HELMET LOCK,Spare part,default (no keyword),7
+PACKING,Spare part,default (no keyword),7
+SELF MOTOR,Spare part,default (no keyword),7
+SELF REALY,Spare part,default (no keyword),7
+SHIELD SQUARE RUBBER,Spare part,default (no keyword),7
+SPEEDOMETER BULB,Spare part,default (no keyword),7
+SPRING,Spare part,default (no keyword),7
+STAY,Spare part,default (no keyword),7
+SWING ARM BUISH KIT,Spare part,default (no keyword),7
+TANK CAP,Spare part,default (no keyword),7
+CLUTCH YOUCK,Spare part,default (no keyword),6
+COOLANT OIL TOP UP,Spare part,default (no keyword),6
+GEAR LEVER BOLT,Spare part,default (no keyword),6
+HANDLE BAR,Spare part,default (no keyword),6
+HEAD LIGHT HOLDER,Spare part,default (no keyword),6
+MAGNET COVER GASKET,Spare part,default (no keyword),6
+MUDGUARD,Spare part,default (no keyword),6
+NUMBER PLATE CLAMP,Spare part,default (no keyword),6
+PETROL LOCK,Spare part,default (no keyword),6
+PETROL PIPE,Spare part,default (no keyword),6
+PLUG,Spare part,default (no keyword),6
+SILENCER,Spare part,default (no keyword),6
+TYRE GUARD,Spare part,default (no keyword),6
+AIR INTAKE,Spare part,default (no keyword),5
+CHAIN COVER RUBBER,Spare part,default (no keyword),5
+DOME REPLACEMENT,Spare part,override,5
+DRUM BOLT WASHER,Spare part,default (no keyword),5
+ENGINE OIL TOPUP,Spare part,default (no keyword),5
+FORK SPRING,Spare part,default (no keyword),5
+FUEL GAUGE,Spare part,default (no keyword),5
+FUSE BOX,Spare part,default (no keyword),5
+HANDLE GRIPPER,Spare part,default (no keyword),5
+HANDLE LOCK,Spare part,default (no keyword),5
+HEAD O RING,Spare part,default (no keyword),5
+LOCK SET BOLT,Spare part,default (no keyword),5
+ONE WAY CLUTCH,Spare part,default (no keyword),5
+PETROL FILTER,Spare part,default (no keyword),5
+PILOT LIGHT,Spare part,default (no keyword),5
+PUMP KIT,Spare part,default (no keyword),5
+REAR BRAKE LIGHT SWITCH,Spare part,default (no keyword),5
+SIDE LOCK,Spare part,default (no keyword),5
+SIDE SHELD RUBBER,Spare part,default (no keyword),5
+SIDE SHIELD LOCK,Spare part,default (no keyword),5
+TAIL LAMP COVER,Spare part,default (no keyword),5
+TOP PLATE,Spare part,default (no keyword),5
+BEDDING BOLT,Spare part,default (no keyword),4
+CARBURETOR,Spare part,default (no keyword),4
+CHOKE CABLE,Spare part,default (no keyword),4
+COOLANT OIL SENSOR,Spare part,default (no keyword),4
+FLASHER,Spare part,default (no keyword),4
+FOG LAMP,Spare part,default (no keyword),4
+GASKET KIT,Spare part,default (no keyword),4
+HOLDER STEP,Spare part,default (no keyword),4
+SAREE GUARD,Spare part,default (no keyword),4
+SIDE STAND MAGNET,Spare part,default (no keyword),4
+SILENCER GASKET,Spare part,default (no keyword),4
+SILENCER JALI,Spare part,default (no keyword),4
+SILENCER JALL SCREW,Spare part,default (no keyword),4
+TANK ASSEMBLY,Spare part,default (no keyword),4
+TANK FOLP,Spare part,default (no keyword),4
+TUBELESS NECK,Spare part,default (no keyword),4
+WIRING,Spare part,default (no keyword),4
+YOKE RUBBER,Spare part,default (no keyword),4
+BC UNIT,Spare part,default (no keyword),3
+BEARING,Spare part,default (no keyword),3
+BEARING SET,Spare part,default (no keyword),3
+CABLE LOCK,Spare part,default (no keyword),3
+CHAIN LINK LOCK,Spare part,default (no keyword),3
+CLUTCH COVER PACKING,Spare part,default (no keyword),3
+COIL,Spare part,default (no keyword),3
+FRONT MASK,Spare part,default (no keyword),3
+GB SHAFT OIL SEAL,Spare part,default (no keyword),3
+HANDLE HOLDER,Spare part,default (no keyword),3
+HEAD SENSOR,Spare part,default (no keyword),3
+HEAD STAY,Spare part,default (no keyword),3
+JALL SCREW,Spare part,default (no keyword),3
+KICKER SPRING,Spare part,default (no keyword),3
+LEVER,Spare part,default (no keyword),3
+MUDGUARD BOLT,Spare part,default (no keyword),3
+REAR TUBE,Spare part,default (no keyword),3
+SEAT LOCK,Spare part,default (no keyword),3
+SIDE BOX,Spare part,default (no keyword),3
+SIDE STAND BRACKET,Spare part,default (no keyword),3
+TUBE,Spare part,default (no keyword),3
+WIND SHIELD LOGO,Spare part,default (no keyword),3
+WIND SHIELD RUBBER,Spare part,default (no keyword),3
+10 SIZE NUT,Spare part,default (no keyword),2
+12 SIZE BOLT,Spare part,default (no keyword),2
+4 WAY SWITCH,Spare part,default (no keyword),2
+6004 BEARING,Spare part,default (no keyword),2
+AXLE,Spare part,default (no keyword),2
+BATTERY CLIP,Spare part,default (no keyword),2
+BOTTLE COIL,Spare part,default (no keyword),2
+BRAKE LIGHT SPRING,Spare part,default (no keyword),2
+BRAKE ROD,Spare part,default (no keyword),2
+BRAKE SWITCH,Spare part,default (no keyword),2
+CENTER STAND SPRING,Spare part,default (no keyword),2
+CRASH GUARD BOLT,Spare part,default (no keyword),2
+DISC HOSE PIPE,Spare part,default (no keyword),2
+ENGINE CASE,Spare part,default (no keyword),2
+FLOAT,Spare part,default (no keyword),2
+FLOAT NEEDLE,Spare part,default (no keyword),2
+FOOT REST ASSEMBLY,Spare part,default (no keyword),2
+FOOT REST RUBBER,Spare part,default (no keyword),2
+FUSE,Spare part,default (no keyword),2
+GB BOLT,Spare part,default (no keyword),2
+GB COVER BOLT,Spare part,default (no keyword),2
+GEAR BOX,Spare part,default (no keyword),2
+GRILL,Spare part,default (no keyword),2
+GRIP SET,Spare part,default (no keyword),2
+HEAD LIGHT RELAY,Spare part,default (no keyword),2
+HORN CLIP,Spare part,default (no keyword),2
+INDICATOR SWITCH,Spare part,default (no keyword),2
+LIGHT RELAY,Spare part,default (no keyword),2
+LIGHT SWITCH,Spare part,default (no keyword),2
+LOCK TYPE PETROL TAP,Spare part,default (no keyword),2
+MAGNET COVER BOLT,Spare part,default (no keyword),2
+MAGWHEEL,Spare part,default (no keyword),2
+MAJOR KIT,Spare part,default (no keyword),2
+MOBILE HOLDER,Spare part,default (no keyword),2
+MUDGUARD CLAMP,Spare part,default (no keyword),2
+NUMBER PLATE STICKER,Spare part,default (no keyword),2
+NUMBER PLATE WITH STICKER,Spare part,default (no keyword),2
+OIL PUMP,Spare part,default (no keyword),2
+ONE WAY CLUTCH BODY,Spare part,default (no keyword),2
+PLUG ADAPTER RUBBER,Spare part,default (no keyword),2
+SEAT,Spare part,default (no keyword),2
+SPEEDOMETER COVER,Spare part,default (no keyword),2
+SPRING AND BRAKE SHOE,Spare part,default (no keyword),2
+STICKER,Spare part,default (no keyword),2
+TANK LOGO,Spare part,default (no keyword),2
+VISOR STICKER,Spare part,default (no keyword),2
+WHEEL ACCELETOR CABLE,Spare part,default (no keyword),2
+WHEEL BOLT,Spare part,default (no keyword),2
+YOKE LEVER,Spare part,default (no keyword),2
+6202 BEARING,Spare part,default (no keyword),1
+6303 BEARING,Spare part,default (no keyword),1
+8 SIZE BOLT,Spare part,default (no keyword),1
+BATTERY TERMINAL,Spare part,default (no keyword),1
+BODY,Spare part,default (no keyword),1
+BODY COVER,Spare part,default (no keyword),1
+BORE,Spare part,default (no keyword),1
+BORE GASKET,Spare part,default (no keyword),1
+BRAKE BUSH KIT,Spare part,default (no keyword),1
+BRAKE PEDAL RUBBER,Spare part,default (no keyword),1
+BRAKE ROD SPRING,Spare part,default (no keyword),1
+BRAKE RUBBER,Spare part,default (no keyword),1
+BULB HOLDER,Spare part,default (no keyword),1
+CAHIN PAD SCREW,Spare part,default (no keyword),1
+CALIPER RUBBER KIT,Spare part,default (no keyword),1
+CAM SHAFT SPRING,Spare part,default (no keyword),1
+CARBURETOR PLATE,Spare part,default (no keyword),1
+CARBURETOR SPRING,Spare part,default (no keyword),1
+CASE BEARING,Spare part,default (no keyword),1
+CENTER STAND,Spare part,default (no keyword),1
+CHAIN PAD,Spare part,default (no keyword),1
+CHOKE SENSOR,Spare part,default (no keyword),1
+CLUTCH CAM SWITCH,Spare part,default (no keyword),1
+CLUTCH OUTLET PIPE,Spare part,default (no keyword),1
+CLUTCH ROLLERS,Spare part,default (no keyword),1
+CLUTCH SHOE,Spare part,default (no keyword),1
+CLUTCH SPRING KIT,Spare part,default (no keyword),1
+COIL START,Spare part,default (no keyword),1
+COOLANT OIL HOSE PIPE,Spare part,default (no keyword),1
+COOLANT OIL TANK,Spare part,default (no keyword),1
+CRASH GASKET,Spare part,default (no keyword),1
+DISC ASSEMBLY,Spare part,default (no keyword),1
+DOME CAP,Spare part,default (no keyword),1
+DOME SCREW RUBBER,Spare part,default (no keyword),1
+DRUM,Spare part,default (no keyword),1
+ENGINE,Spare part,default (no keyword),1
+ENGINE CASE BEARING ASSEMBLY,Spare part,default (no keyword),1
+ENGINE OIL TANK COVER SEAT LADIES ENGINE GUARD,Spare part,default (no keyword),1
+ENGINE RUBBER,Spare part,default (no keyword),1
+ENGINE SCREW KIT,Spare part,default (no keyword),1
+ENGINE TEM SENSOR,Spare part,default (no keyword),1
+FIBER LOCK,Spare part,default (no keyword),1
+FOG LAMP SET,Spare part,default (no keyword),1
+FORK,Spare part,default (no keyword),1
+FRONT NO PLATE WITH STIKER-,Spare part,default (no keyword),1
+FUEL TANK,Spare part,default (no keyword),1
+FUEL TAP,Spare part,default (no keyword),1
+FUEL WIRING KIT,Spare part,default (no keyword),1
+GB COVER,Spare part,default (no keyword),1
+GB COVER SCREW,Spare part,default (no keyword),1
+GEAR AND WASHER,Spare part,default (no keyword),1
+GEAR BOX OIL,Spare part,default (no keyword),1
+GEAR LEVER ASSEMBLY,Spare part,default (no keyword),1
+GEAR LEVER BUSH,Spare part,default (no keyword),1
+GEAR LEVER OIL SEAL,Spare part,default (no keyword),1
+GEAR SHAFT SPRING,Spare part,default (no keyword),1
+GRILL SET,Spare part,default (no keyword),1
+HALF ENGINE AND CARBORATOR,Spare part,default (no keyword),1
+HAND GLOUSE,Spare part,default (no keyword),1
+HANDLE BAR LIGHT,Spare part,default (no keyword),1
+HANDLE WEIGHT BOLT,Spare part,default (no keyword),1
+HANDLE WEIGHT LIGHT,Spare part,default (no keyword),1
+HANDLEBAR RUBBER,Spare part,default (no keyword),1
+HEAD BORE GASKET,Spare part,default (no keyword),1
+HEAD GASKET KIT,Spare part,default (no keyword),1
+HEAD LAMP CONTROL,Spare part,default (no keyword),1
+HEAD LIGHT CLIP,Spare part,default (no keyword),1
+HEAD LIGHT GRILL,Spare part,default (no keyword),1
+HEAD LIGHT WIRING,Spare part,default (no keyword),1
+HELMET,Spare part,default (no keyword),1
+HELMET CABLE,Spare part,default (no keyword),1
+HIGH BEAM BULB,Spare part,default (no keyword),1
+INTAKE,Spare part,default (no keyword),1
+KICKER,Spare part,default (no keyword),1
+KICKER RUBBER,Spare part,default (no keyword),1
+LEVER BOLT,Spare part,default (no keyword),1
+LEVER RUBBER,Spare part,default (no keyword),1
+LIGHTING COIL,Spare part,default (no keyword),1
+MAGNET ASSEMBLY,Spare part,default (no keyword),1
+MAGNET COIL,Spare part,default (no keyword),1
+MAGNET COIL AND PICKUP COIL,Spare part,default (no keyword),1
+MAGNET COVER PACKING,Spare part,default (no keyword),1
+MAGNET COVER STICKER,Spare part,default (no keyword),1
+MAGNET OIL SEAL,Spare part,default (no keyword),1
+MASK,Spare part,default (no keyword),1
+MUDGUARD FLOP,Spare part,default (no keyword),1
+O RING KIT,Spare part,default (no keyword),1
+OIL CAMP O RING,Spare part,default (no keyword),1
+OIL COOLER CAP,Spare part,default (no keyword),1
+OIL COOLER PIPE,Spare part,default (no keyword),1
+OIL SEAL WATER PUMP,Spare part,default (no keyword),1
+ONE WAY BODY,Spare part,default (no keyword),1
+ONE WAY CLUTCH ASSEMBLY,Spare part,default (no keyword),1
+PILOT LIGHT BULB,Spare part,default (no keyword),1
+POSITION LAMP,Spare part,default (no keyword),1
+POWER ADAPTER,Spare part,default (no keyword),1
+POWER COIL,Spare part,default (no keyword),1
+RADIATOR,Spare part,default (no keyword),1
+RADIATOR FAN,Spare part,default (no keyword),1
+REAR SHOCK ABSORBER,Spare part,default (no keyword),1
+REAR TAIL LAMP GRILL,Spare part,default (no keyword),1
+RELAY,Spare part,default (no keyword),1
+RIGHT SHIELD CAP,Spare part,default (no keyword),1
+RIM,Spare part,default (no keyword),1
+RIM TUBLESS NECK,Spare part,default (no keyword),1
+SEAT COWL STICKER,Spare part,default (no keyword),1
+SELF KIT,Spare part,default (no keyword),1
+SERVICE AND ONE WAY CLUTCH BUSH KIT,Spare part,override,1
+SHIELD COVER,Spare part,default (no keyword),1
+SHIELD LOCK,Spare part,default (no keyword),1
+SIDE MASK,Spare part,default (no keyword),1
+SIDE STAND BOLT,Spare part,default (no keyword),1
+SIDE STAND RUBBER,Spare part,default (no keyword),1
+SIDE SWITCH MAGNET,Spare part,default (no keyword),1
+SPEEDOMETER CLAMP,Spare part,default (no keyword),1
+SPEEDOMETER FLOP,Spare part,default (no keyword),1
+SPEEDOMETER GLASS,Spare part,default (no keyword),1
+SPEEDOMETER STAY,Spare part,default (no keyword),1
+STAND LOCK PIN,Spare part,default (no keyword),1
+STAND RUBBER,Spare part,default (no keyword),1
+STOPPER,Spare part,default (no keyword),1
+STOPPER HOLDER,Spare part,default (no keyword),1
+TANK RUBBER,Spare part,default (no keyword),1
+U BUSH,Spare part,default (no keyword),1
+VISOR BOTTOM COVER,Spare part,default (no keyword),1
+VISOR WITH LABOUR,Spare part,override,1
+WHEEL ASSEMBLY,Spare part,default (no keyword),1
+WHEEL AXLE,Spare part,default (no keyword),1
+WHEEL NECK,Spare part,default (no keyword),1
+WHEEL TUBE,Spare part,default (no keyword),1
+WIND SHIELD RUBBER KIT,Spare part,default (no keyword),1
+YOKE SET,Spare part,default (no keyword),1
