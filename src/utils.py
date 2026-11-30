@@ -5,6 +5,7 @@ utils.py - small helpers used by several modules (saving files, figures, environ
 import hashlib
 import importlib
 import json
+import logging
 import platform
 import sys
 
@@ -30,8 +31,21 @@ def is_installed(module_name):
         return False
 
 
+def quiet_library_logs():
+    """Prophet prints 'Importing plotly failed' when it is imported (plotly is only used for
+    Prophet's own interactive charts, not in this project) and cmdstanpy prints two lines per fit.
+    Silence both so the notebook stays readable."""
+    for name in ["prophet", "cmdstanpy"]:
+        logger = logging.getLogger(name)
+        logger.handlers.clear()
+        logger.addHandler(logging.NullHandler())
+        logger.setLevel(logging.CRITICAL)
+        logger.propagate = False
+
+
 def environment_info():
     """Python version, operating system and the version of every library (or 'not installed')."""
+    quiet_library_logs()
     versions = {}
     for name, module_name in LIBRARIES.items():
         try:

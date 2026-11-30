@@ -5,12 +5,13 @@ The libraries are imported INSIDE the functions, so the rest of the project
 still works on a computer where statsmodels or prophet is not installed.
 """
 
-import logging
 import warnings
 from itertools import product
 
 import numpy as np
 import pandas as pd
+
+from src.utils import quiet_library_logs
 
 
 # ----------------------------------------------------------------------------- SARIMA
@@ -69,20 +70,10 @@ def sarima_forecast_ahead(history, horizon, config):
 
 
 # ----------------------------------------------------------------------------- Prophet
-def _quiet_prophet():
-    """Prophet/cmdstanpy print two log lines per fit - silence them so the notebook stays readable."""
-    for name in ["prophet", "cmdstanpy"]:
-        logger = logging.getLogger(name)
-        logger.handlers.clear()
-        logger.addHandler(logging.NullHandler())
-        logger.setLevel(logging.CRITICAL)
-        logger.propagate = False
-
-
 def make_prophet(config):
+    quiet_library_logs()          # must run BEFORE prophet is imported
     from prophet import Prophet
 
-    _quiet_prophet()
     settings = config["models"]["prophet"]
     holidays = pd.DataFrame({
         "holiday": "festival",
